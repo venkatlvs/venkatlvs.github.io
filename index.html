@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venkat Snahith Lakkoju | Software Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Base styling for scroll-reveal animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Staggered delays for child elements */
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+
+        /* Custom AI glowing gradient text */
+        .ai-text-glow {
+            text-shadow: 0 0 20px rgba(45, 212, 191, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased overflow-x-hidden relative">
+
+    <!-- AI Neural Network Background Canvas -->
+    <canvas id="neural-net" class="fixed top-0 left-0 w-full h-full -z-10 opacity-30"></canvas>
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 w-full bg-slate-950/80 backdrop-blur-md z-50 border-b border-slate-800 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <span class="text-xl font-bold tracking-tight bg-gradient-to-r from-teal-400 to-blue-500 bg-clip-text text-transparent hover:scale-105 transition-transform cursor-pointer ai-text-glow">
+                VSL.dev
+            </span>
+            <div class="flex space-x-6 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-teal-400 transition-colors duration-300">About</a>
+                <a href="#skills" class="hover:text-teal-400 transition-colors duration-300">Skills</a>
+                <a href="#experience" class="hover:text-teal-400 transition-colors duration-300">Experience</a>
+                <a href="#achievements" class="hover:text-teal-400 transition-colors duration-300">Achievements</a>
+                <a href="#contact" class="hover:text-teal-400 transition-colors duration-300">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="about" class="pt-32 pb-20 md:pt-40 md:pb-28 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col-reverse md:flex-row items-center gap-12 relative z-10">
+        <div class="flex-1 space-y-6 reveal active">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 text-sm font-medium border border-teal-500/20 shadow-[0_0_15px_rgba(45,212,191,0.2)]">
+                <span class="w-2 h-2 rounded-full bg-teal-400 animate-pulse shadow-[0_0_8px_#2dd4bf]"></span> Open to Opportunities
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white">
+                Hi, I'm <span class="bg-gradient-to-r from-teal-400 to-blue-500 bg-clip-text text-transparent ai-text-glow">Venkat Snahith</span>
+            </h1>
+            <p class="text-xl text-slate-400 font-medium">Software Engineer around 7 years of experience</p>
+            <p class="text-slate-400 leading-relaxed max-w-2xl">
+                Expertise in developing APIs, enterprise applications, and microservices using Spring Framework and JavaEE. Proven ability to collaborate effectively and quickly acquire new skills to deliver efficient solutions.
+            </p>
+            
+            <!-- Contact Links -->
+            <div class="flex flex-wrap gap-4 pt-4">
+                <a href="mailto:venkatsnahithlvs@gmail.com" class="group flex items-center px-6 py-3 rounded-lg bg-teal-500 text-slate-950 font-bold hover:bg-teal-400 hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(45,212,191,0.4)] transition-all duration-300">
+                    <i class="fa-solid fa-envelope mr-2 group-hover:scale-110 transition-transform"></i> Email Me
+                </a>
+                <a href="tel:+918682099633" class="group flex items-center px-6 py-3 rounded-lg bg-slate-900/50 backdrop-blur-sm text-slate-200 font-semibold hover:bg-slate-800 hover:-translate-y-1 transition-all duration-300 border border-slate-700 hover:border-teal-500/50">
+                    <i class="fa-solid fa-phone mr-2 group-hover:scale-110 transition-transform text-teal-400"></i> Call
+                </a>
+                <a href="https://linkedin.com/in/venkatsnahithlvs1997" target="_blank" rel="noopener noreferrer" class="group flex items-center px-6 py-3 rounded-lg bg-slate-900/50 backdrop-blur-sm text-slate-200 font-semibold hover:bg-[#0077b5] hover:border-[#0077b5] hover:text-white hover:-translate-y-1 transition-all duration-300 border border-slate-700">
+                    <i class="fa-brands fa-linkedin mr-2 group-hover:scale-110 transition-transform"></i> LinkedIn
+                </a>
+                <a href="https://github.com/venkatlvs" target="_blank" rel="noopener noreferrer" class="group flex items-center px-6 py-3 rounded-lg bg-slate-900/50 backdrop-blur-sm text-slate-200 font-semibold hover:bg-white hover:border-white hover:text-slate-900 hover:-translate-y-1 transition-all duration-300 border border-slate-700">
+                    <i class="fa-brands fa-github mr-2 group-hover:scale-110 transition-transform"></i> GitHub
+                </a>
+            </div>
+        </div>
+
+        <!-- Profile Image with Google Drive Link -->
+        <div class="w-64 h-64 md:w-80 md:h-80 relative flex-shrink-0 reveal active delay-100 group">
+            <div class="absolute inset-0 rounded-full bg-gradient-to-r from-teal-500 to-blue-500 blur-2xl opacity-40 group-hover:opacity-60 group-hover:scale-110 transition-all duration-500"></div>
+            <div class="w-full h-full rounded-2xl overflow-hidden border-2 border-slate-700 bg-slate-800 relative z-10 transform group-hover:-translate-y-2 group-hover:rotate-2 transition-all duration-500 shadow-2xl">
+                <img src="https://drive.google.com/uc?export=view&id=1OruIDwYQ8np_2Y0xQ77M6SKwuco6as5Q" alt="Venkat Snahith Lakkoju" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
+            </div>
+        </div>
+    </header>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 relative z-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold tracking-tight text-white mb-12 flex items-center gap-3 reveal">
+                <span class="text-teal-400">//</span> Technical Toolbox
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Category 1 -->
+                <div class="p-6 rounded-xl bg-slate-900/60 backdrop-blur-md border border-slate-800 hover:border-teal-500/50 hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(45,212,191,0.15)] transition-all duration-300 reveal delay-100 group">
+                    <div class="w-12 h-12 rounded-lg bg-teal-500/10 text-teal-400 flex items-center justify-center mb-6 text-xl group-hover:scale-110 group-hover:bg-teal-500/20 transition-all duration-300 shadow-[0_0_15px_rgba(45,212,191,0.1)]">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Languages & Frameworks</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 text-sm font-medium rounded-md bg-slate-950 text-slate-300 border border-slate-700 hover:text-teal-400 hover:border-teal-500/50 transition-colors shadow-sm">Java 8/11/17</span>
+                        <span class="px-3 py-1 text-sm font-medium rounded-md bg-slate-950 text-slate-300 border border-slate-700 hover:text-teal-400 hover:border-teal-500/50 transition-colors shadow-sm">Spring Boot</span>
+                        <span class="px-3 py-1 text-sm font-medium rounded-md bg-slate-950 text-slate-300 border border-slate-700 hover:text-teal-400 hover:border-teal-500/50 transition-colors shadow-sm">Spring Data JPA</span>
+                        <span class="px-3 py-1 text-sm font-medium rounded-md bg-slate-950 text-slate-300 border border-slate-700 hover:text-teal-400 hover:border-teal-500/50 transition-colors shadow-sm">Kafka</span>
+                    </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="p-6 rounded-xl bg-slate-900/60 backdrop-blur-md border border-slate-800 hover:border-blue-500/50 hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.15)] transition-all duration-300 reveal delay-200 group">
+                    <div class="w-12 h-12 rounded-lg bg-blue-500/10 text-blue-400 flex items-center justify-center mb-6 text-xl group-hover:scale-110 group-hover:bg-blue-500/20 transition-all duration-300 shadow-[0_0_15px_rgba(59,130,246,0.1)]">
+                        <i class="fa-solid fa-cloud"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Cloud & Infrastructure</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 text-sm font-medium rounded-md bg-slate-950 text-slate-300 border border-slate-700 hover:text-blue-400 hover:border-blue-500/50 transition-colors shadow-sm">AWS (ECS, EC2, S3)</span>
+                        <span class="px-3 py-1 text-sm font-medium rounded-md bg-slate-950 text-slate-300 border border-slate-700 hover:text-blue-400 hover:border-blue-500/50 transition-colors shadow-sm">OpenShift</span>
+                        <span class="px-3 py-1 text-sm font-medium rounded-md bg-slate-950 text-slate-300 border border-slate-700 hover:text-blue-400 hover:border-blue-500/50 transition-colors shadow-sm">Docker & Kubernetes</span>
+                    </div>
+                </div>
+
+                <!-- Category 3 -->
+                <div class="p-6 rounded-xl bg-slate-900/60 backdrop-blur-md border border-slate-800 hover:border-purple-500/50 hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(168,85,247,0.15)] transition-all duration-300 reveal delay-300 group">
+                    <div class="w-12 h-12 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center mb-6 text-xl group-hover:scale-110 group-hover:bg-purple-500/20 transition-all duration-300 shadow-[0_0_15px_rgba(168,85,247,0.1)]">
+                        <i class="fa-solid fa-vial"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Testing, QA & Data</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 text-sm font-medium rounded-md bg-slate-950 text-slate-300 border border-slate-700 hover:text-purple-400 hover:border-purple-500/50 transition-colors shadow-sm">PostgreSQL / MySQL</span>
+                        <span class="px-3 py-1 text-sm font-medium rounded-md bg-slate-950 text-slate-300 border border-slate-700 hover:text-purple-400 hover:border-purple-500/50 transition-colors shadow-sm">JUnit 5 / Mockito</span>
+                        <span class="px-3 py-1 text-sm font-medium rounded-md bg-slate-950 text-slate-300 border border-slate-700 hover:text-purple-400 hover:border-purple-500/50 transition-colors shadow-sm">Cucumber (BDD)</span>
+                        <span class="px-3 py-1 text-sm font-medium rounded-md bg-slate-950 text-slate-300 border border-slate-700 hover:text-purple-400 hover:border-purple-500/50 transition-colors shadow-sm">SonarQube / Splunk</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 overflow-hidden relative z-10">
+        <h2 class="text-3xl font-bold tracking-tight text-white mb-12 flex items-center gap-3 reveal">
+            <span class="text-teal-400">//</span> Professional Journey
+        </h2>
+
+        <div class="relative border-l-2 border-slate-800 pl-6 md:pl-8 space-y-16">
+            
+            <!-- American Express -->
+            <div class="relative group reveal">
+                <div class="absolute -left-[31px] md:-left-[39px] top-1 w-4 h-4 rounded-full bg-slate-900 border-4 border-slate-700 group-hover:scale-150 group-hover:bg-teal-400 group-hover:border-slate-900 transition-all duration-300 group-hover:shadow-[0_0_10px_#2dd4bf]"></div>
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+                    <h3 class="text-xl font-bold text-white group-hover:text-teal-400 transition-colors ai-text-glow">Software Engineer III</h3>
+                    <span class="text-sm font-medium text-teal-400 bg-teal-500/10 px-2 py-0.5 rounded border border-teal-500/20 self-start sm:self-auto">Nov 2025 – Present</span>
+                </div>
+                <p class="text-sm font-semibold text-slate-400 mb-4">American Express India Private Limited, Chennai</p>
+                <ul class="text-slate-400 space-y-3 text-sm list-none bg-slate-900/30 p-4 rounded-lg border border-slate-800/50 backdrop-blur-sm">
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-teal-500 text-xs mt-1"></i> 
+                        <span>Architected and implemented scalable software solutions for All Nippon Airways (ANA) loyalty programs, enhancing member engagement and reward processing efficiency.</span>
+                    </li>
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-teal-500 text-xs mt-1"></i> 
+                        <span>Implementing different airline features such as accrual mechanism, UI components, batch mechanisms.</span>
+                    </li>
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-teal-500 text-xs mt-1"></i> 
+                        <span>Optimized system reliability by identifying root causes of complex technical debt and deploying critical patches to high-traffic production environments.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- RELX -->
+            <div class="relative group reveal">
+                <div class="absolute -left-[31px] md:-left-[39px] top-1 w-4 h-4 rounded-full bg-slate-900 border-4 border-slate-700 group-hover:scale-150 group-hover:bg-blue-400 group-hover:border-slate-900 transition-all duration-300 group-hover:shadow-[0_0_10px_#3b82f6]"></div>
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition-colors">Senior Software Engineer</h3>
+                    <span class="text-sm font-medium text-slate-400 bg-slate-900 border border-slate-700 px-2 py-0.5 rounded self-start sm:self-auto">Feb 2024 – Nov 2025</span>
+                </div>
+                <p class="text-sm font-semibold text-slate-400 mb-4">RELX India Private Limited, Chennai</p>
+                <ul class="text-slate-400 space-y-3 text-sm list-none bg-slate-900/30 p-4 rounded-lg border border-slate-800/50 backdrop-blur-sm grid grid-cols-1 md:grid-cols-2 gap-x-6">
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-blue-500 text-xs mt-1"></i> Created a file transfer integration using serialization for SFTP and SMB across systems, generating $372M in revenue.
+                    </li>
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-blue-500 text-xs mt-1"></i> Achieved a 100% API success rate by designing and implementing retry and circuit breaker mechanisms for all microservices.
+                    </li>
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-blue-500 text-xs mt-1"></i> Cut costs by $36,000 through optimization of AWS application instance sizes.
+                    </li>
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-blue-500 text-xs mt-1"></i> Built microservices to automate transactions, reducing manual work by 70%.
+                    </li>
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-blue-500 text-xs mt-1"></i> Implemented Cucumber for regression testing across services, saving 360 hours of manual testing.
+                    </li>
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-blue-500 text-xs mt-1"></i> Developed a REST Client for API interactions, improving flexibility by 40% and performance by 30%.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Citibank -->
+            <div class="relative group reveal">
+                <div class="absolute -left-[31px] md:-left-[39px] top-1 w-4 h-4 rounded-full bg-slate-900 border-4 border-slate-700 group-hover:scale-150 group-hover:bg-purple-400 group-hover:border-slate-900 transition-all duration-300 group-hover:shadow-[0_0_10px_#a855f7]"></div>
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+                    <h3 class="text-xl font-bold text-white group-hover:text-purple-400 transition-colors">Software Engineer</h3>
+                    <span class="text-sm font-medium text-slate-400 bg-slate-900 border border-slate-700 px-2 py-0.5 rounded self-start sm:self-auto">Jan 2022 – Feb 2024</span>
+                </div>
+                <p class="text-sm font-semibold text-slate-400 mb-4">Citicorp Services (Citibank) India Pvt Limited, Chennai</p>
+                <ul class="text-slate-400 space-y-3 text-sm list-none bg-slate-900/30 p-4 rounded-lg border border-slate-800/50 backdrop-blur-sm">
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-purple-500 text-xs mt-1"></i> Integrated various probing mechanisms in OpenShift, resulting in a 0% build failure rate and a 100% improvement in monitoring effectiveness.
+                    </li>
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-purple-500 text-xs mt-1"></i> Contributed as an individual performer on 5+ projects, consistently completing tasks within SLA requirements (95% adherence) and ensuring smooth handover.
+                    </li>
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-purple-500 text-xs mt-1"></i> Integrated different payment systems to Citibank application across Asia Pacific regions.
+                    </li>
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-purple-500 text-xs mt-1"></i> Implemented a new alerts platform and a sophisticated alert system that reduced transaction latency to 200 milliseconds.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Infosys -->
+            <div class="relative group reveal">
+                <div class="absolute -left-[31px] md:-left-[39px] top-1 w-4 h-4 rounded-full bg-slate-900 border-4 border-slate-700 group-hover:scale-150 group-hover:bg-yellow-400 group-hover:border-slate-900 transition-all duration-300 group-hover:shadow-[0_0_10px_#facc15]"></div>
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+                    <h3 class="text-xl font-bold text-white group-hover:text-yellow-400 transition-colors">Systems Engineer</h3>
+                    <span class="text-sm font-medium text-slate-400 bg-slate-900 border border-slate-700 px-2 py-0.5 rounded self-start sm:self-auto">Jan 2020 – Dec 2021</span>
+                </div>
+                <p class="text-sm font-semibold text-slate-400 mb-4">Infosys Limited, Bengaluru</p>
+                <ul class="text-slate-400 space-y-3 text-sm list-none bg-slate-900/30 p-4 rounded-lg border border-slate-800/50 backdrop-blur-sm">
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-yellow-500 text-xs mt-1"></i> Performed reverse engineering on BAU code to enhance the development of enterprise applications and legacy systems.
+                    </li>
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-yellow-500 text-xs mt-1"></i> Generated API documentation using Swagger API, reducing manual documentation efforts by 50%.
+                    </li>
+                    <li class="flex items-start gap-2 hover:text-slate-200 transition-colors">
+                        <i class="fa-solid fa-chevron-right text-yellow-500 text-xs mt-1"></i> Developed Spring Batch applications to process and store millions of records in the database efficiently.
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-20 relative z-10 reveal">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-3xl font-bold tracking-tight text-white mb-8 flex items-center gap-3">
+                    <i class="fa-solid fa-trophy text-teal-400 text-2xl drop-shadow-[0_0_8px_rgba(45,212,191,0.5)]"></i> Achievements
+                </h2>
+                <div class="space-y-4">
+                    <div class="p-4 rounded-lg bg-slate-900/60 backdrop-blur-md border border-slate-800 flex items-start gap-3 hover:-translate-y-1 hover:border-teal-500/50 transition-all shadow-md">
+                        <i class="fa-solid fa-award text-yellow-500 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-white">Earned Insta Award at Infosys</h4>
+                            <p class="text-sm text-slate-400">For accelerated project delivery under stringent timelines.</p>
+                        </div>
+                    </div>
+                    <div class="p-4 rounded-lg bg-slate-900/60 backdrop-blur-md border border-slate-800 flex items-start gap-3 hover:-translate-y-1 hover:border-teal-500/50 transition-all shadow-md">
+                        <i class="fa-solid fa-award text-yellow-500 mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-white">Recognized as Best Performer</h4>
+                            <p class="text-sm text-slate-400">For developing microservices for a Citibank project.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="text-3xl font-bold tracking-tight text-white mb-8 flex items-center gap-3">
+                    <i class="fa-solid fa-graduation-cap text-teal-400 text-2xl drop-shadow-[0_0_8px_rgba(45,212,191,0.5)]"></i> Education Qualification
+                </h2>
+                <div class="p-6 rounded-lg bg-slate-900/60 backdrop-blur-md border border-slate-800 hover:-translate-y-1 hover:border-teal-500/50 transition-all shadow-md">
+                    <span class="text-xs font-semibold text-teal-400 tracking-wider uppercase">April 2019</span>
+                    <h3 class="text-xl font-bold text-white mt-1">Bachelor’s in Engineering, Mechanical</h3>
+                    <p class="text-slate-400 font-medium mt-1">Anna University</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Bottom Contact -->
+    <footer id="contact" class="bg-slate-950/80 backdrop-blur-md py-12 border-t border-slate-800 relative z-10">
+        <div class="max-w-6xl mx-auto px-4 text-center space-y-6">
+            <h2 class="text-2xl font-bold text-white ai-text-glow">Let's Build Something Together</h2>
+            <div class="flex justify-center gap-6 text-2xl">
+                <a href="https://github.com/venkatlvs" target="_blank" rel="noopener noreferrer" class="text-slate-500 hover:text-white hover:-translate-y-1 hover:drop-shadow-[0_0_10px_rgba(255,255,255,0.5)] transition-all duration-300">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/venkatsnahithlvs1997" target="_blank" rel="noopener noreferrer" class="text-slate-500 hover:text-[#0077b5] hover:-translate-y-1 hover:drop-shadow-[0_0_10px_rgba(0,119,181,0.5)] transition-all duration-300">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="mailto:venkatsnahithlvs@gmail.com" class="text-slate-500 hover:text-teal-400 hover:-translate-y-1 hover:drop-shadow-[0_0_10px_rgba(45,212,191,0.5)] transition-all duration-300">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+                <a href="tel:+918682099633" class="text-slate-500 hover:text-teal-400 hover:-translate-y-1 hover:drop-shadow-[0_0_10px_rgba(45,212,191,0.5)] transition-all duration-300">
+                    <i class="fa-solid fa-phone"></i>
+                </a>
+            </div>
+            <p class="text-sm text-slate-600">&copy; 2026 Venkat Snahith Lakkoju. Developed with Tailwind CSS.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // 1. Scroll Reveal Animation Logic
+        document.addEventListener("DOMContentLoaded", function() {
+            const reveals = document.querySelectorAll(".reveal");
+            
+            const revealOnScroll = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("active");
+                        observer.unobserve(entry.target); 
+                    }
+                });
+            }, {
+                threshold: 0.1, 
+                rootMargin: "0px 0px -50px 0px"
+            });
+
+            reveals.forEach(reveal => {
+                revealOnScroll.observe(reveal);
+            });
+        });
+
+        // 2. AI Neural Network Particle Background Logic
+        const canvas = document.getElementById('neural-net');
+        const ctx = canvas.getContext('2d');
+        let width, height, particles;
+
+        function initCanvas() {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+            particles = [];
+            // Create particles based on screen size to maintain performance
+            const particleCount = Math.floor(width / 20); 
+            
+            for (let i = 0; i < particleCount; i++) {
+                particles.push({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    vx: (Math.random() - 0.5) * 0.7, // Velocity X
+                    vy: (Math.random() - 0.5) * 0.7, // Velocity Y
+                    radius: Math.random() * 1.5 + 0.5
+                });
+            }
+        }
+
+        function animateCanvas() {
+            requestAnimationFrame(animateCanvas);
+            ctx.clearRect(0, 0, width, height);
+            
+            // AI Teal color for particles and lines
+            ctx.fillStyle = 'rgba(45, 212, 191, 0.8)';
+            ctx.strokeStyle = 'rgba(45, 212, 191, 0.15)';
+            ctx.lineWidth = 1;
+
+            // Update particle positions
+            particles.forEach(p => {
+                p.x += p.vx;
+                p.y += p.vy;
+
+                // Bounce off walls
+                if (p.x < 0 || p.x > width) p.vx *= -1;
+                if (p.y < 0 || p.y > height) p.vy *= -1;
+
+                // Draw node
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                ctx.fill();
+            });
+
+            // Draw connecting lines if nodes are close to each other
+            for (let i = 0; i < particles.length; i++) {
+                for (let j = i + 1; j < particles.length; j++) {
+                    let dx = particles[i].x - particles[j].x;
+                    let dy = particles[i].y - particles[j].y;
+                    let dist = Math.sqrt(dx * dx + dy * dy);
+                    
+                    if (dist < 120) {
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+        }
+
+        // Initialize and handle window resizing
+        window.addEventListener('resize', initCanvas);
+        initCanvas();
+        animateCanvas();
+    </script>
+</body>
+</html>
